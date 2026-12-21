@@ -73,3 +73,4 @@ Saved 2026-12-21. Free when self-hosted/run yourself. OpenHiggsfield and OpenSEO
 - mifi/lossless-cut
 - OpenCut-app/OpenCut - AI video editor
 - Comfy-Org/ComfyUI - already saved, workflow hub
+- Lemo-Opuscar - 99 code-made film styles: lemomo-ai/lemo-opuscar
