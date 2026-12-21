@@ -74,3 +74,22 @@ Saved 2026-12-21. Free when self-hosted/run yourself. OpenHiggsfield and OpenSEO
 - OpenCut-app/OpenCut - AI video editor
 - Comfy-Org/ComfyUI - already saved, workflow hub
 - Lemo-Opuscar - 99 code-made film styles: lemomo-ai/lemo-opuscar
+
+## Lead Scraping
+
+- gosom/google-maps-scraper
+- huginn/huginn
+- mendableai/firecrawl
+- reacherhq/check-if-email-exists
+- knadh/listmonk - already saved
+- twentyhq/twenty - already saved
+- n8n-io/n8n - already saved
+- browser-use/browser-use
+- Remote jobs - note: search later
+
+## Website Design
+
+- darkroomengineering/lenis - smooth scroll
+- greensock/GSAP - already saved
+- tengbao/vanta - animated backgrounds
+- DavidHDev/react-bits - animated components
