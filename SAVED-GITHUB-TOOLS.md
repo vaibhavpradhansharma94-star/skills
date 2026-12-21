@@ -37,3 +37,39 @@ Saved 2026-12-21. Free when self-hosted/run yourself. OpenHiggsfield and OpenSEO
 - 21st Dev Magic MCP - premium components: https://github.com/21st-dev/magic-mcp
 - Hairline - cursor-reactive line figures: https://github.com/lucasmarkes/hairline
 - Unslop - AI UI cleanup skill: https://github.com/heydamir/unslop
+
+
+## AI Video Best Repos
+
+- Wan-Video/Wan2.2 - realistic text/image video
+- Tencent-Hunyuan/HunyuanVideo - realistic
+- Lightricks/LTX-Video - fast audio video
+- THUDM/CogVideo
+- genmoai/mochi
+- hpcaitech/Open-Sora
+- SkyworkAI/SkyReels-V2
+- lllyasviel/FramePack - long animation
+- kijai/ComfyUI-WanVideoWrapper
+- Lightricks/ComfyUI-LTXVideo
+- guoyww/AnimateDiff - animation
+- Doubiiu/DynamiCrafter
+- TMElyralab/MuseTalk - lip sync
+- OpenTalker/SadTalker
+- Rudrabha/Wav2Lip
+- KwaiVGI/LivePortrait
+- facefusion/facefusion
+- hacksider/Deep-Live-Cam
+- m-bain/whisperX - captions
+- SWivid/F5-TTS - voice clone
+- myshell-ai/OpenVoice
+- ManimCommunity/manim - stickman/math animation
+- 3b1b/manim
+- motion-canvas/motion-canvas - explainer animation
+- theatre-js/theatre
+- remotion-dev/remotion - already saved
+- FFmpeg/FFmpeg - editing engine
+- Zulko/moviepy
+- WyattBlue/auto-editor - silence cut
+- mifi/lossless-cut
+- OpenCut-app/OpenCut - AI video editor
+- Comfy-Org/ComfyUI - already saved, workflow hub
