@@ -85,7 +85,7 @@ Saved 2026-12-21. Free when self-hosted/run yourself. OpenHiggsfield and OpenSEO
 - twentyhq/twenty - already saved
 - n8n-io/n8n - already saved
 - browser-use/browser-use
-- Remote jobs - note: search later
+- speedyapply/JobSpy - remote internship/job scraper (LinkedIn, Indeed, Glassdoor, Naukri etc), is_remote filter, for Vaibhav remote internships/jobs in 1-2 months agency learning: https://github.com/speedyapply/JobSpy
 
 ## Website Design
 
