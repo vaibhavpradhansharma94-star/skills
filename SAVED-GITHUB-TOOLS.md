@@ -93,3 +93,9 @@ Saved 2026-12-21. Free when self-hosted/run yourself. OpenHiggsfield and OpenSEO
 - greensock/GSAP - already saved
 - tengbao/vanta - animated backgrounds
 - DavidHDev/react-bits - animated components
+
+- details.so - website design inspiration/tools, found by Vaibhav 2026-12-22: https://details.so
+- smoothly.federic.ooo - website design inspiration/tools, found by Vaibhav 2026-12-22: https://smoothly.federic.ooo
+- osmo.supply - website design inspiration/tools, found by Vaibhav 2026-12-22: https://osmo.supply
+- annnimate.com - website design inspiration/tools, found by Vaibhav 2026-12-22: https://annnimate.com
+- maxibestof.one - website design inspiration/tools, found by Vaibhav 2026-12-22: https://maxibestof.one
